@@ -1,0 +1,7 @@
+SKILL 10 AND PRACTICAL 5:
+
+Docker Compose Run Commands
+
+>docker login
+>docker compose up --build
+
